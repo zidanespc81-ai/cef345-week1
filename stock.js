@@ -39,7 +39,7 @@
  console.log("profit per unit: ",profitPerUnit(highestProfitProduct),"XAF");
 
  function outOfStock(products){
-    return products.filter((p)=>p.qty===0);
+  return products.filter(p => p.qty < p.minQty);
  }
  const empty= outOfStock(products);
  console.log("\n PRODUCTS  OUT OF STOCK: ");

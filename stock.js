@@ -1,7 +1,7 @@
  const products =[
     {
         name: "Rice ( 50kg bag)",
-        qty: 4,
+        qty: 6,
         minQty:2,
         buy:21000,
         sell:23500

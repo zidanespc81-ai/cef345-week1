@@ -2,6 +2,8 @@
     {
         name: "Rice ( 50kg bag)",
         qty: 6,
+        qty: 6,
+
         minQty:2,
         buy:21000,
         sell:23500
@@ -32,6 +34,9 @@
  const stockValue=products.reduce((total,p)=>total+ p.qty*p.buy,0);
  console.log("\n STOCK VALUE AT BUYING PRICE: ",stockValue,"XAF");
  function profitPerUnit(product){return product.sell-product.buy;}
+ function profitPerUnit(product) {
+  return product.sellingPrice - product.costPrice;
+}
  const highestProfitProduct=products.reduce((highest,current)=>profitPerUnit(current)>profitPerUnit(highest)?current:highest);
 
  console.log("\nProduct with highest profit per unit: ");
